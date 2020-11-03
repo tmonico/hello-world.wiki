@@ -1,0 +1,1 @@
+If you're having trouble running version 20.4.0, install 20.4.1. It's way better :)
